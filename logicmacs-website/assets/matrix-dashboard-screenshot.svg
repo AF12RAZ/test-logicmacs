@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="100%" height="100%" fill="none">
+  <defs>
+    <style>
+      .app-bg { fill: #0f1210; }
+      .sidebar-bg { fill: #161b17; }
+      .card-bg { fill: #1d241f; stroke: #2a352c; stroke-width: 1; }
+      .active-tab { fill: #b9d313; color: #111; }
+      .text-main { fill: #e2e8e0; font-family: 'DM Sans', system-ui, sans-serif; }
+      .text-muted { fill: #7c8879; font-family: 'DM Sans', system-ui, sans-serif; }
+      .text-lime { fill: #b9d313; font-family: 'DM Sans', system-ui, sans-serif; }
+      .text-mono { font-family: 'JetBrains Mono', monospace; }
+      .cam-feed { fill: #111713; stroke: #263328; stroke-width: 1; }
+      .pulse-dot { animation: livePulse 2s infinite ease-in-out; }
+      @keyframes livePulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <!-- Browser Container Window Frame -->
+  <rect x="0" y="0" width="1000" height="620" rx="10" class="app-bg" stroke="#333" stroke-width="1"/>
+
+  <!-- Browser Header Bar -->
+  <rect x="0" y="0" width="1000" height="38" rx="10" fill="#1b201c"/>
+  <circle cx="20" cy="19" r="6" fill="#e74c3c"/>
+  <circle cx="38" cy="19" r="6" fill="#f1c40f"/>
+  <circle cx="56" cy="19" r="6" fill="#2ecc71"/>
+  <rect x="250" y="7" width="500" height="24" rx="4" fill="#0f1210" stroke="#2d362e" stroke-width="1"/>
+  <text x="380" y="23" class="text-muted" font-size="11">matrix-smart-tech.gov.in/cctv-challan-command</text>
+
+  <!-- Sidebar Nav -->
+  <rect x="0" y="38" width="220" height="582" class="sidebar-bg"/>
+  <text x="24" y="75" font-family="'Manrope', sans-serif" font-weight="800" font-size="18" fill="#ffffff">MATRIX <tspan fill="#b9d313">SMART</tspan></text>
+  <text x="24" y="92" class="text-muted" font-size="10" letter-spacing="1">TRAFFIC & POLICE CHALLAN</text>
+
+  <!-- Sidebar Nav Links -->
+  <rect x="15" y="115" width="190" height="36" rx="6" fill="#b9d313"/>
+  <text x="40" y="138" font-family="'DM Sans', sans-serif" font-weight="bold" font-size="13" fill="#11120f">📹 Live CCTV Feeds</text>
+
+  <text x="40" y="180" class="text-main" font-size="13">🚨 Challan Register</text>
+  <text x="40" y="220" class="text-main" font-size="13">🚦 Signal Control</text>
+  <text x="40" y="260" class="text-main" font-size="13">📊 ANPR Analytics</text>
+  <text x="40" y="300" class="text-main" font-size="13">🗺️ Multi-City Map</text>
+  <text x="40" y="340" class="text-main" font-size="13">⚙️ System Audit</text>
+
+  <rect x="15" y="520" width="190" height="65" rx="6" class="card-bg"/>
+  <text x="25" y="542" class="text-lime" font-size="11" font-weight="bold">DEPLOYMENT SCOPE</text>
+  <text x="25" y="560" class="text-main" font-size="11">AP • Bangalore • Hyd • Nasik</text>
+  <text x="25" y="575" class="text-muted" font-size="10">Active Cameras: 4,820</text>
+
+  <!-- Main Content Dashboard -->
+  <!-- Top Stat Bar -->
+  <g transform="translate(240, 55)">
+    <!-- Stat 1 -->
+    <rect x="0" y="0" width="175" height="70" rx="8" class="card-bg"/>
+    <text x="15" y="24" class="text-muted" font-size="11">LIVE CAMERAS</text>
+    <text x="15" y="52" class="text-main text-mono" font-size="22" font-weight="bold">4,820 <tspan class="text-lime" font-size="14">ONLINE</tspan></text>
+
+    <!-- Stat 2 -->
+    <rect x="190" y="0" width="175" height="70" rx="8" class="card-bg"/>
+    <text x="205" y="24" class="text-muted" font-size="11">CHALLANS TODAY</text>
+    <text x="205" y="52" class="text-lime text-mono" font-size="22" font-weight="bold">14,290</text>
+
+    <!-- Stat 3 -->
+    <rect x="380" y="0" width="175" height="70" rx="8" class="card-bg"/>
+    <text x="395" y="24" class="text-muted" font-size="11">AUTO-ANPR MATCH</text>
+    <text x="395" y="52" class="text-main text-mono" font-size="22" font-weight="bold">99.4%</text>
+
+    <!-- Stat 4 -->
+    <rect x="570" y="0" width="170" height="70" rx="8" class="card-bg"/>
+    <text x="585" y="24" class="text-muted" font-size="11">SYSTEM STATUS</text>
+    <circle cx="593" cy="46" r="5" fill="#2ecc71" class="pulse-dot"/>
+    <text x="605" y="50" class="text-main" font-weight="bold" font-size="13">OPERATIONAL</text>
+  </g>
+
+  <!-- CCTV Camera Grid (4 Feeds) -->
+  <g transform="translate(240, 140)">
+    <!-- Feed 1: MG Road Bangalore -->
+    <rect x="0" y="0" width="360" height="210" rx="8" class="cam-feed"/>
+    <!-- Grid overlay lines simulating video feed -->
+    <line x1="0" y1="105" x2="360" y2="105" stroke="#1d2820" stroke-width="1"/>
+    <line x1="180" y1="0" x2="180" y2="210" stroke="#1d2820" stroke-width="1"/>
+    <rect x="10" y="10" width="160" height="22" rx="4" fill="rgba(0,0,0,0.7)"/>
+    <circle cx="20" cy="21" r="4" fill="#e74c3c" class="pulse-dot"/>
+    <text x="30" y="25" fill="#fff" font-size="11" font-weight="bold">CAM 01 — MG ROAD (BLR)</text>
+
+    <!-- Simulated Vehicle Bounding Box -->
+    <rect x="90" y="70" width="140" height="80" fill="none" stroke="#b9d313" stroke-width="2" stroke-dasharray="6 3"/>
+    <rect x="90" y="52" width="110" height="18" fill="#b9d313"/>
+    <text x="96" y="65" fill="#111" font-weight="bold" font-size="10">SPEED: 78 KM/H (LIMIT 50)</text>
+
+    <!-- Feed 2: Jubilee Hills Hyd -->
+    <rect x="380" y="0" width="360" height="210" rx="8" class="cam-feed"/>
+    <rect x="390" y="10" width="170" height="22" rx="4" fill="rgba(0,0,0,0.7)"/>
+    <circle cx="400" cy="21" r="4" fill="#e74c3c" class="pulse-dot"/>
+    <text x="410" y="25" fill="#fff" font-size="11" font-weight="bold">CAM 04 — JUBILEE HILLS (HYD)</text>
+    <rect x="460" y="80" width="120" height="70" fill="none" stroke="#2ecc71" stroke-width="1.5"/>
+    <rect x="460" y="65" width="90" height="16" fill="#1d241f"/>
+    <text x="465" y="77" fill="#2ecc71" font-size="10">NO VIOLATION</text>
+
+    <!-- Feed 3: Vizag Beach Road (AP) -->
+    <rect x="0" y="225" width="360" height="210" rx="8" class="cam-feed"/>
+    <rect x="10" y="235" width="170" height="22" rx="4" fill="rgba(0,0,0,0.7)"/>
+    <circle cx="20" cy="246" r="4" fill="#e74c3c" class="pulse-dot"/>
+    <text x="30" y="250" fill="#fff" font-size="11" font-weight="bold">CAM 12 — BEACH ROAD (AP)</text>
+
+    <!-- Feed 4: Nasik Highway Junction -->
+    <rect x="380" y="225" width="360" height="210" rx="8" class="cam-feed"/>
+    <rect x="390" y="235" width="170" height="22" rx="4" fill="rgba(0,0,0,0.7)"/>
+    <circle cx="400" cy="246" r="4" fill="#e74c3c" class="pulse-dot"/>
+    <text x="410" y="250" fill="#fff" font-size="11" font-weight="bold">CAM 08 — NASIK HIGHWAY</text>
+  </g>
+
+  <!-- Live Challan Stream Panel (Right/Bottom) -->
+  <g transform="translate(240, 445)">
+    <rect x="0" y="0" width="740" height="160" rx="8" class="card-bg"/>
+    <text x="20" y="25" class="text-lime" font-size="12" font-weight="bold">REAL-TIME POLICE CHALLAN QUEUE</text>
+    <line x1="20" y1="35" x2="720" y2="35" stroke="#2a352c"/>
+
+    <!-- Row 1 -->
+    <text x="20" y="60" class="text-main text-mono" font-size="12">CH-99201</text>
+    <text x="110" y="60" class="text-main" font-size="12">KA-01-MJ-8892</text>
+    <text x="230" y="60" class="text-muted" font-size="12">Overspeeding (78 km/h)</text>
+    <text x="440" y="60" class="text-main" font-size="12">Bangalore Zone 2</text>
+    <rect x="580" y="46" width="130" height="20" rx="4" fill="#b9d313"/>
+    <text x="595" y="60" fill="#111" font-weight="bold" font-size="10">AUTO-DISPATCHED</text>
+
+    <!-- Row 2 -->
+    <text x="20" y="95" class="text-main text-mono" font-size="12">CH-99202</text>
+    <text x="110" y="95" class="text-main" font-size="12">AP-31-CB-4410</text>
+    <text x="230" y="95" class="text-muted" font-size="12">Red Light Violation</text>
+    <text x="440" y="95" class="text-main" font-size="12">Visakhapatnam AP</text>
+    <rect x="580" y="81" width="130" height="20" rx="4" fill="#b9d313"/>
+    <text x="595" y="95" fill="#111" font-weight="bold" font-size="10">AUTO-DISPATCHED</text>
+
+    <!-- Row 3 -->
+    <text x="20" y="130" class="text-main text-mono" font-size="12">CH-99203</text>
+    <text x="110" y="130" class="text-main" font-size="12">TS-09-FA-1002</text>
+    <text x="230" y="130" class="text-muted" font-size="12">No Helmet Detected</text>
+    <text x="440" y="130" class="text-main" font-size="12">Hyderabad Central</text>
+    <rect x="580" y="116" width="130" height="20" rx="4" fill="#333" stroke="#b9d313" stroke-width="1"/>
+    <text x="600" y="130" class="text-lime" font-size="10">PENDING REVIEW</text>
+  </g>
+</svg>

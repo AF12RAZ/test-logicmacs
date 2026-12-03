@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%" fill="none">
+  <defs>
+    <style>
+      .ink-line { stroke: #171a17; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-thick { stroke: #171a17; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .lime-accent { stroke: #96ac00; stroke-width: 2; fill: rgba(185, 211, 19, 0.35); }
+      .lime-fill { fill: #b9d313; }
+      .grid-line { stroke: rgba(23, 26, 23, 0.12); stroke-width: 1; stroke-dasharray: 4 4; }
+      .node-pulse { animation: nodepulse 2.5s infinite ease-in-out; transform-origin: center; }
+      @keyframes nodepulse { 0%, 100% { r: 6px; } 50% { r: 10px; fill: #b9d313; } }
+      .connection-dash { stroke: #96ac00; stroke-width: 2; stroke-dasharray: 6 6; animation: dashMove 15s linear infinite; }
+      @keyframes dashMove { to { stroke-dashoffset: -120; } }
+    </style>
+  </defs>
+
+  <!-- Background grid -->
+  <path class="grid-line" d="M 60 0 V 400 M 180 0 V 400 M 300 0 V 400 M 420 0 V 400 M 540 0 V 400"/>
+  <path class="grid-line" d="M 0 80 H 600 M 0 200 H 600 M 0 320 H 600"/>
+
+  <!-- Knowledge Graph Nodes & Connections (RAG AI Vector Mesh) -->
+  <path class="connection-dash" d="M 120 130 L 250 90 L 380 140 L 490 100"/>
+  <path class="connection-dash" d="M 120 130 L 220 220 L 380 140 M 220 220 L 360 280 L 490 230 M 380 140 L 490 230"/>
+  <path class="connection-dash" d="M 250 90 L 360 280"/>
+
+  <!-- Knowledge Nodes -->
+  <circle cx="120" cy="130" r="8" fill="#171a17" class="ink-line"/>
+  <circle cx="250" cy="90" r="10" class="lime-accent" stroke="#171a17" stroke-width="2"/>
+  <circle cx="380" cy="140" r="12" class="lime-fill" stroke="#171a17" stroke-width="2.5"/>
+  <circle cx="490" cy="100" r="7" fill="#171a17"/>
+  <circle cx="220" cy="220" r="9" fill="#171a17"/>
+  <circle cx="360" cy="280" r="11" class="lime-accent" stroke="#171a17" stroke-width="2"/>
+  <circle cx="490" cy="230" r="8" class="lime-fill" stroke="#171a17" stroke-width="2"/>
+
+  <!-- Document Stack Sketch (Left) -->
+  <g transform="translate(60, 190)">
+    <!-- Doc 3 (Back) -->
+    <rect x="20" y="20" width="100" height="130" rx="4" fill="#ffffff" class="ink-line" transform="rotate(-8 20 20)"/>
+    <!-- Doc 2 (Middle) -->
+    <rect x="10" y="10" width="100" height="130" rx="4" fill="#f4f6ef" class="ink-line" transform="rotate(5 10 10)"/>
+    <!-- Doc 1 (Front - Main Research File) -->
+    <rect x="0" y="0" width="105" height="135" rx="4" fill="#ffffff" class="ink-thick"/>
+    <path class="ink-line" d="M 15 25 H 90 M 15 45 H 75 M 15 65 H 85 M 15 85 H 60 M 15 105 H 80"/>
+    <circle cx="80" cy="85" r="4" class="lime-fill"/>
+    <rect x="15" y="15" width="35" height="6" rx="2" class="lime-fill"/>
+  </g>
+
+  <!-- Large Magnifying Search Glass / RAG Lens (Center Stage) -->
+  <g transform="translate(240, 100)">
+    <!-- Lens Reflection & Shadow -->
+    <circle cx="100" cy="100" r="78" fill="rgba(185, 211, 19, 0.15)" class="ink-line"/>
+    <!-- Thick Glass Outer Ring -->
+    <circle cx="100" cy="100" r="72" class="ink-thick" fill="#ffffff" fill-opacity="0.85"/>
+    <circle cx="100" cy="100" r="62" stroke="#96ac00" stroke-width="3" stroke-dasharray="8 4"/>
+
+    <!-- Inside Lens: Semantic Match Highlights -->
+    <rect x="52" y="65" width="96" height="18" rx="4" class="lime-fill"/>
+    <text x="58" y="78" font-family="'Manrope', sans-serif" font-weight="bold" font-size="11" fill="#171a17">HYD-ACOUSTICS</text>
+
+    <path class="ink-line" d="M 52 95 H 145 M 52 112 H 130 M 52 129 H 115"/>
+    <circle cx="138" cy="112" r="3" class="lime-fill"/>
+
+    <!-- RAG Vector Similarity Badge inside lens -->
+    <rect x="52" y="138" width="70" height="16" rx="8" fill="#171a17"/>
+    <text x="60" y="150" font-family="monospace" font-size="9" fill="#b9d313">SIM: 98.4%</text>
+
+    <!-- Handle -->
+    <path class="ink-thick" d="M 152 152 L 210 210" stroke-linecap="round"/>
+    <rect x="200" y="200" width="20" height="50" rx="6" class="ink-thick" fill="#171a17" transform="rotate(45 200 200)"/>
+  </g>
+
+  <!-- Spark Doodles (AI intelligence vibes) -->
+  <path d="M 460 60 L 465 75 L 480 80 L 465 85 L 460 100 L 455 85 L 440 80 L 455 75 Z" class="lime-fill" stroke="#171a17" stroke-width="1.5"/>
+  <path d="M 180 60 L 183 70 L 193 73 L 183 76 L 180 86 L 177 76 L 167 73 L 177 70 Z" fill="#171a17"/>
+
+  <!-- Naval / Defense Research Badge Sketch (Right Side) -->
+  <g transform="translate(430, 260)">
+    <rect x="0" y="0" width="140" height="85" rx="6" fill="#ffffff" class="ink-line"/>
+    <path class="ink-line" d="M 15 20 H 125"/>
+    <text x="15" y="14" font-family="'Manrope', sans-serif" font-weight="bold" font-size="10" fill="#171a17">NSTL CLASSIFIED RAG</text>
+    <path class="ink-line" d="M 15 38 H 90 M 15 52 H 110 M 15 66 H 70"/>
+    <circle cx="120" cy="52" r="8" fill="#171a17"/>
+    <path d="M 116 52 L 119 55 L 125 48" stroke="#b9d313" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Hand Note Label -->
+  <text x="80" y="55" font-family="'Kalam', cursive" font-size="16" fill="#171a17" transform="rotate(-4 80 55)">RAG Retrieval • Vector Search</text>
+</svg>

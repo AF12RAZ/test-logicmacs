@@ -1,0 +1,9 @@
+{
+  "name": "logicmacs-website-root",
+  "version": "1.0.0",
+  "description": "Logicmacs website root",
+  "scripts": {
+    "dev": "python -m http.server 8000 --directory logicmacs-website",
+    "start": "python -m http.server 8000 --directory logicmacs-website"
+  }
+}
